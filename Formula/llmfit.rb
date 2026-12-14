@@ -1,26 +1,26 @@
 class Llmfit < Formula
   desc "Terminal tool that right-sizes LLM models to your system hardware"
   homepage "https://github.com/AlexsJones/llmfit"
-  version "1.1.25"
+  version "1.1.26"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AlexsJones/llmfit/releases/download/v#{version}/llmfit-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "83bc4f58027372b99801f9754d25a421da66171bc24216198d71b7f2582140c5"
+      sha256 "e3c46da804ea4abed70258651a4389daea526a428e9f99a843c0192f78111151"
     else
       url "https://github.com/AlexsJones/llmfit/releases/download/v#{version}/llmfit-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "4b9f4589658245206cc20225ab7d6d23cbf7fc31a37d6a2990a02bcb2ec6419e"
+      sha256 "bcd69998fb67b4c64df4ad31a26c7a29b0539581ead290debb6af42cea98354f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/AlexsJones/llmfit/releases/download/v#{version}/llmfit-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1b99334fef8476edc35ba01a1ab931242b45fa3afd990b09b6505b65011b8359"
+      sha256 "35705cf476b9d972526cd04057b6ee4254d95c9f3905e6f8154aef6e56d094a0"
     else
       url "https://github.com/AlexsJones/llmfit/releases/download/v#{version}/llmfit-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b8482bf175434c2e63b9a07f054a9108ba6c3ec6bd5cc4b2b35f3f9b82c13793"
+      sha256 "d8b509a1a22d0285862dbb7278f16c3070d1272b1ad1aeefe0e6ab0d884309f1"
     end
   end
 
